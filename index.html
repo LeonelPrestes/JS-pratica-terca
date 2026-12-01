@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula 20 - Axios</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+  <h1>Usuários com Axios</h1>
+
+  <section>
+    <h2>Lista de usuários</h2>
+    <button id="carregar">Carregar usuários</button>
+    <button id="limpar">Limpar dados locais</button>
+
+    <label for="busca">Buscar por nome:</label>
+    <input id="busca" type="search" />
+
+    <p id="status" aria-live="polite">Aguardando consulta.</p>
+    <ul id="lista"></ul>
+  </section>
+
+  <section>
+    <h2>Criar usuário</h2>
+    <form id="formulario">
+      <label for="nome">Nome:</label>
+      <input id="nome" type="text" required />
+
+      <label for="email">E-mail:</label>
+      <input id="email" type="email" required />
+
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="status-post" aria-live="polite"></p>
+    <p id="resultado"></p>
+    <p class="nota">O JSONPlaceholder simula o POST. O usuário fica salvo apenas neste navegador.</p>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
