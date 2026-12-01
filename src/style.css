@@ -61,16 +61,20 @@ form button {
 #lista {
     list-style: none;
     padding: 0;
-    max-height: 300px;
     overflow-y: auto;
 }
 
 #lista li {
+    cursor: pointer;
     background-color: #f5f5f5;
     border: 1px solid #ddd;
     border-radius: 5px;
     padding: 12px;
     margin-bottom: 8px;
+}
+
+#lista li:hover {
+    background-color: #ddd;
 }
 
 #limpar {
